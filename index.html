@@ -1,0 +1,205 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E.B.A Marcenaria | Móveis Sob Medida</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container row-between">
+      <a href="#inicio" class="logo" data-page="inicio"><strong>E.B.A</strong> MARCENARIA</a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#inicio" class="active" data-page="inicio">Início</a>
+        <a href="#projetos" data-page="projetos">Projetos</a>
+        <a href="#servicos" data-page="servicos">Serviços</a>
+        <a href="#materiais" data-page="materiais">Materiais</a>
+        <a href="#sobre" data-page="sobre">Sobre</a>
+        <a href="#contato" data-page="contato">Contato</a>
+      </nav>
+
+      <div class="row-gap">
+        <button class="btn btn-primary" data-goto="contato">Orçamento</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PÁGINA 1: INÍCIO -->
+    <section id="page-inicio" class="page">
+      <div class="hero">
+        <div class="container grid-2">
+          <div>
+            <span class="tag">Estúdio & Oficina Sob Medida</span>
+            <h1>Marcenaria sob medida com precisão, estética e durabilidade</h1>
+            <p>Móveis planejados, peças exclusivas em madeira maciça e painéis arquitetônicos com produção própria e cumprimento de prazo.</p>
+            <div class="row-gap">
+              <button class="btn btn-primary" data-goto="projetos">Ver projetos</button>
+              <button class="btn btn-outline" data-goto="contato">Pedir orçamento</button>
+            </div>
+          </div>
+          <img class="hero-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Ambiente com marcenaria sob medida" />
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <h2>Categorias de atuação</h2>
+          <div class="grid-3">
+            <div class="card clickable" data-cat="Cozinhas"><h3>Cozinhas & Gourmet</h3><p>Armários, ilhas e torres funcionais.</p></div>
+            <div class="card clickable" data-cat="Salas"><h3>Salas & Painéis</h3><p>Painéis ripados, racks e estantes.</p></div>
+            <div class="card clickable" data-cat="Quartos"><h3>Dormitórios & Closets</h3><p>Guarda-roupas piso-teto e closets.</p></div>
+            <div class="card clickable" data-cat="Peças Autorais"><h3>Madeira Maciça</h3><p>Mesas, aparadores e peças exclusivas.</p></div>
+            <div class="card clickable" data-cat="Escritórios"><h3>Corporativo</h3><p>Estações de trabalho e salas de reunião.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section bg-alt">
+        <div class="container">
+          <h2>Como trabalhamos</h2>
+          <div class="grid-4">
+            <div class="card"><strong>01. Briefing</strong><p>Levantamento de medidas e necessidades.</p></div>
+            <div class="card"><strong>02. Projeto 3D</strong><p>Detalhamento e escolha de materiais.</p></div>
+            <div class="card"><strong>03. Produção</strong><p>Fabricação própria em nossa oficina.</p></div>
+            <div class="card"><strong>04. Instalação</strong><p>Entrega e montagem limpa no local.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="row-between">
+            <h2>Projetos em destaque</h2>
+            <button class="btn btn-outline" data-goto="projetos">Ver todos</button>
+          </div>
+          <div class="grid-3" id="featuredList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 2: PROJETOS -->
+    <section id="page-projetos" class="page" hidden>
+      <div class="banner"><div class="container"><h1>Portfólio de Projetos</h1></div></div>
+      <div class="section">
+        <div class="container">
+          <div class="filters" id="filterBar">
+            <button class="pill active" data-env="Todos">Todos</button>
+            <button class="pill" data-env="Cozinhas">Cozinhas</button>
+            <button class="pill" data-env="Salas">Salas</button>
+            <button class="pill" data-env="Quartos">Quartos</button>
+            <button class="pill" data-env="Escritórios">Escritórios</button>
+            <button class="pill" data-env="Peças Autorais">Peças Autorais</button>
+          </div>
+          <div class="grid-3" id="portfolioList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETALHE DO PROJETO -->
+    <section id="page-detalhe" class="page" hidden>
+      <div class="section">
+        <div class="container">
+          <button class="btn-link" data-goto="projetos">&larr; Voltar aos projetos</button>
+          <div id="detailBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 3: SERVIÇOS -->
+    <section id="page-servicos" class="page" hidden>
+      <div class="banner"><div class="container"><h1>Serviços & Arquitetos</h1></div></div>
+      <div class="section">
+        <div class="container grid-2">
+          <div class="card"><h3>Residencial Sob Medida</h3><p>Cozinhas, closets, salas e banheiros planejados ao milímetro.</p></div>
+          <div class="card"><h3>Corporativo & Comercial</h3><p>Escritórios, recepções e lojas com alta durabilidade.</p></div>
+          <div class="card"><h3>Peças em Madeira Maciça</h3><p>Mesas e mobiliário autoral com encaixes tradicionais.</p></div>
+          <div class="card"><h3>Para Arquitetos e Designers</h3><p>Execução fiel de plantas (PDF/DWG), amostras físicas e cotação em até 48h.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 4: MATERIAIS -->
+    <section id="page-materiais" class="page" hidden>
+      <div class="banner"><div class="container"><h1>Materiais e Acabamentos</h1></div></div>
+      <div class="section">
+        <div class="container grid-3">
+          <div class="card"><h3>Madeira Maciça</h3><p>Freijó, Tauari, Cumaru e Nogueira secos em estufa.</p></div>
+          <div class="card"><h3>Lâminas Naturais</h3><p>Veios naturais com acabamento em verniz PU fosco.</p></div>
+          <div class="card"><h3>MDF Ultra & Naval</h3><p>Alta resistência à umidade para cozinhas e banheiros.</p></div>
+          <div class="card"><h3>Laca Acetinada</h3><p>Pintura uniforme sem emendas aparentes.</p></div>
+          <div class="card"><h3>Ferragens Premium</h3><p>Corrediças ocultas e dobradiças com amortecimento.</p></div>
+          <div class="card"><h3>Conservação</h3><p>Limpar apenas com pano levemente úmido, sem álcool ou solventes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 5: SOBRE -->
+    <section id="page-sobre" class="page" hidden>
+      <div class="banner"><div class="container"><h1>Sobre a E.B.A Marcenaria</h1></div></div>
+      <div class="section">
+        <div class="container grid-2">
+          <div>
+            <h2>Oficina própria e madeira certificada</h2>
+            <p>Unimos o cuidado artesanal à precisão técnica para entregar móveis duráveis e fiéis ao projeto.</p>
+            <p>Trabalhamos apenas com madeira de origem legal certificada (DOF/FSC) e equipe própria de montagem.</p>
+          </div>
+          <img class="hero-img" src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=80" alt="Oficina E.B.A Marcenaria" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 6: CONTATO / ORÇAMENTO -->
+    <section id="page-contato" class="page" hidden>
+      <div class="banner"><div class="container"><h1>Solicitar Orçamento</h1></div></div>
+      <div class="section">
+        <div class="container grid-2">
+          <form id="quoteForm" class="card">
+            <label>Nome *<input type="text" id="name" required placeholder="Seu nome" /></label>
+            <label>WhatsApp *<input type="tel" id="phone" required placeholder="(21) 99999-9999" /></label>
+            <label>Cidade / Bairro *<input type="text" id="city" required placeholder="Ex: Rio de Janeiro" /></label>
+            <label>Ambiente *
+              <select id="env" required>
+                <option value="">Selecione...</option>
+                <option>Cozinha / Área Gourmet</option>
+                <option>Sala / Painel</option>
+                <option>Dormitório / Closet</option>
+                <option>Madeira Maciça</option>
+                <option>Escritório / Corporativo</option>
+                <option>Projeto de Arquitetura</option>
+              </select>
+            </label>
+            <label>Descrição do projeto *<textarea id="desc" rows="3" required placeholder="Medidas aproximadas ou detalhes..."></textarea></label>
+            <div class="row-gap">
+              <button type="submit" class="btn btn-primary">Enviar pedido</button>
+              <button type="button" id="waBtn" class="btn btn-wa">Enviar pelo WhatsApp</button>
+            </div>
+            <p id="feedback" class="feedback" hidden></p>
+          </form>
+
+          <div class="card">
+            <h3>Atendimento Direto</h3>
+            <p><strong>WhatsApp:</strong> (21) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@ebamarcenaria.com.br</p>
+            <p><strong>Horário:</strong> Seg a Sex, 08h às 18h</p>
+            <a class="btn btn-wa" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20da%20E.B.A%20Marcenaria." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row-between">
+      <p><strong>E.B.A Marcenaria</strong> • Móveis sob medida e madeira maciça</p>
+      <p>&copy; 2026 E.B.A Marcenaria</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
